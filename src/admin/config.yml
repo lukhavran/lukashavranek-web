@@ -93,6 +93,8 @@ collections:
         pattern: ['^[\s\S]{1,155}$', "Maximálně 155 znaků"]
       - { label: Popis při sdílení na sítích, name: social_description, widget: text, required: false, hint: Nepovinné. Když zůstane prázdné, použije se popis pro Google. }
       - { label: Text na kartě v přehledu epizod, name: card_text, widget: text, required: false, hint: Nepovinné. Když zůstane prázdné, použije se popis pro Google. }
+      - { label: "EN: Název epizody", name: title_en, widget: string, required: false, hint: Pro anglickou verzi webu (/en/podcast/). Když zůstane prázdné, použije se český název. }
+      - { label: "EN: Text na kartě", name: card_text_en, widget: text, required: false, hint: Pro anglickou verzi webu. Když zůstane prázdné, použije se český text. }
 
   # --------------------------------------------------------------------- BLOG
   - name: articles
@@ -119,6 +121,8 @@ collections:
           - { label: Běh, value: beh }
       - { label: Datum zveřejnění, name: date, widget: datetime, type: date, required: false, hint: "Články s datem se řadí od nejnovějšího a jsou nad staršími články bez data." }
       - { label: Perex (krátký popis na kartě), name: summary, widget: text }
+      - { label: "EN: Název článku", name: title_en, widget: string, required: false, hint: Pro anglickou verzi webu (/en/blog/). Když zůstane prázdné, použije se český název. }
+      - { label: "EN: Perex", name: summary_en, widget: text, required: false, hint: Pro anglickou verzi webu. Když zůstane prázdné, použije se český perex. }
       - label: Odkaz na externí článek
         name: external_url
         widget: string
@@ -146,6 +150,7 @@ collections:
         file: src/_data/podcast.yml
         fields:
           - { label: Úvodní text, name: intro, widget: text }
+          - { label: "EN: Úvodní text", name: intro_en, widget: text, required: false, hint: Pro anglickou verzi webu (/en/podcast/). }
           - { label: Odkaz na YouTube, name: youtube_url, widget: string, required: false }
           - { label: Odkaz na Spotify, name: spotify_url, widget: string, required: false, hint: Až podcast poběží na Spotify, vložte sem adresu a tlačítko se na stránce objeví. }
           - { label: Odkaz na Apple Podcasts, name: apple_url, widget: string, required: false }
@@ -155,6 +160,7 @@ collections:
         file: src/_data/media.yml
         fields:
           - { label: Úvodní text, name: intro, widget: text }
+          - { label: "EN: Úvodní text", name: intro_en, widget: text, required: false, hint: Pro anglickou verzi webu (/en/media/). }
           - label: Rozhovory a podcasty
             name: appearances
             widget: list
@@ -170,8 +176,10 @@ collections:
                   - { label: Rozhovor, value: rozhovor }
               - { label: Pořad nebo médium, name: outlet, widget: string }
               - { label: Název dílu nebo rozhovoru, name: title, widget: string, required: false }
+              - { label: "EN: Název dílu nebo rozhovoru", name: title_en, widget: string, required: false, hint: Pro anglickou verzi webu. }
               - { label: Adresa (URL), name: url, widget: string, pattern: ['^https?://', "Adresa musí začínat https://"] }
               - { label: ID videa na YouTube, name: youtube_id, widget: string, required: false, hint: "Část adresy za v=. Položka s videem dostane na stránce V médiích kartu s náhledem, bez videa se zařadí mezi psané rozhovory." }
               - { label: Rok, name: year, widget: number, value_type: int, required: false }
               - { label: Délka (minuty), name: duration_min, widget: number, value_type: int, min: 1, required: false }
               - { label: Krátký popis, name: text, widget: text, required: false }
+              - { label: "EN: Krátký popis", name: text_en, widget: text, required: false, hint: Pro anglickou verzi webu. }

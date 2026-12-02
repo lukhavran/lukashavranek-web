@@ -1,0 +1,56 @@
+---
+permalink: "/en/media/"
+nav: "media"
+title: "In the media — interviews and podcasts | Lukáš Havránek"
+description: "Interviews and podcasts with Lukáš Havránek on habits, self-discipline, dopamine and ultra running: Deep Talks, BrainCast, Vlastním tempem and more. In Czech."
+og_title: "In the media — Lukáš Havránek"
+og_type: "website"
+---
+{% extends "base.njk" %}
+
+{% block main %}
+
+  <section class="block">
+    <div class="wrap">
+      <span class="eyebrow">In the media</span>
+      <h1 style="font-size:clamp(1.9rem,4vw,2.6rem)">Conversations about habits, dopamine and running</h1>
+      <p class="sub" style="margin-top:8px">{{ media.intro_en or media.intro }}</p>
+      <p style="font-size:.88rem;opacity:.75;margin-top:10px">All interviews are in Czech; the titles and descriptions are translated. On YouTube, you can turn on auto-translated subtitles.</p>
+
+      <div class="ep-list">
+{%- for m in media.appearances %}{% if m.youtube_id %}
+        <article class="ep-card">
+          <a href="{{ m.url }}" target="_blank" rel="noopener">
+            <span class="ep-thumb">
+              <img src="https://i.ytimg.com/vi/{{ m.youtube_id }}/maxresdefault.jpg" alt="{{ m.outlet }} — {{ m.title_en or m.title }}" width="1280" height="720" loading="lazy">
+            </span>
+            <div class="ep-body">
+              <span class="eyebrow" style="margin-bottom:6px">{{ m.outlet }}</span>
+              <h2>{{ m.title_en or m.title }}</h2>
+              {%- if m.text_en or m.text %}
+              <p>{{ m.text_en or m.text }}</p>
+              {%- endif %}
+              <div class="ep-meta">{% if m.year %}<span>{{ m.year }}</span><span>·</span>{% endif %}{% if m.duration_min %}<span>approx. {{ m.duration_min }} min</span><span>·</span>{% endif %}<span>Play ↗</span></div>
+            </div>
+          </a>
+        </article>
+{%- endif %}{% endfor %}
+      </div>
+
+      <h2 style="margin-top:56px">Written interviews</h2>
+      <ul class="media-list">
+{%- for m in media.appearances %}{% if not m.youtube_id %}
+        <li class="media-item">
+          <a href="{{ m.url }}" target="_blank" rel="noopener">
+            <span class="media-kind {{ m.kind }}">{{ 'Podcast' if m.kind == 'podcast' else 'Interview' }}</span>
+            <span class="media-name">{{ m.outlet }}{% if m.title_en or m.title %} — {{ m.title_en or m.title }}{% endif %}</span>
+            <span class="media-arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+{%- endif %}{% endfor %}
+      </ul>
+      <p style="font-size:.82rem;opacity:.6;margin-top:16px">Links open in a new window.</p>
+    </div>
+  </section>
+
+{% endblock %}

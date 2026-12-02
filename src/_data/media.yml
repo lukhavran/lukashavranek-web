@@ -1,57 +1,71 @@
 intro: "Výběr podcastů a rozhovorů, ve kterých jsem byl hostem: od sebedisciplíny a pozornosti po Beskydskou sedmičku."
+intro_en: "A selection of podcasts and interviews in which I was a guest: from self-discipline and attention to the Beskydy Seven mountain race."
 appearances:
   - kind: podcast
     outlet: "BrainCast"
     title: "B7 nedokončí každý třetí. Co s tím?"
+    title_en: "One in three doesn't finish B7. What can be done about it?"
     url: "https://www.youtube.com/watch?v=3R9YlTv3XJ4"
     youtube_id: "3R9YlTv3XJ4"
     year: 2026
     duration_min: 28
     text: "O Beskydské sedmičce, na které jsem startoval dvanáctkrát a osmkrát ji dokončil. A o tom, co jsem z ní viděl za kamerou a v zákulisí."
+    text_en: "About the Beskydy Seven (B7), which I have started twelve times and finished eight times. And about what I saw of it behind the camera and backstage."
   - kind: podcast
     outlet: "Vlastním tempem"
     title: "Do hor neutíkám. Chodím tam žít."
+    title_en: "I don't run away to the mountains. I go there to live."
     url: "https://www.youtube.com/watch?v=KD5h6ZKSMjE"
     youtube_id: "KD5h6ZKSMjE"
     year: 2025
     duration_min: 104
     text: "O ultra běhání, B7 a motivaci běhat dlouhé vzdálenosti. A taky o tom, jak pracovat s dopaminem, plánovat si čas a žít kvalitněji."
+    text_en: "About ultra running, B7 and the motivation to run long distances. And also about how to work with dopamine, plan your time and live a better life."
   - kind: podcast
     outlet: "Inspiro Jakuba Stejskala"
     title: "Jak zlepšit efektivitu? Co je to dopamin a jak s ním pracovat"
+    title_en: "How to improve effectiveness? What dopamine is and how to work with it"
     url: "https://www.youtube.com/watch?v=rdcsYUCOUn0"
     youtube_id: "rdcsYUCOUn0"
     year: 2023
     duration_min: 39
     text: "O tom, jak být efektivní, co by mělo mít přednost a podle čeho se rozhodovat. A o dopaminu: co to je, jak s ním plýtváme a jak ho dostat zpátky do rovnováhy."
+    text_en: "About how to be effective, what should take priority and how to make decisions. And about dopamine: what it is, how we waste it and how to bring it back into balance."
   - kind: podcast
     outlet: "Deep Talks"
     title: "Jak se zbavit závislosti na „levném“ dopaminu?"
+    title_en: "How to break free from an addiction to “cheap” dopamine?"
     url: "https://www.youtube.com/watch?v=f5FNxC78oMI"
     youtube_id: "f5FNxC78oMI"
     year: 2023
     duration_min: 44
     text: "Jak fungují závislosti na takzvaném levném dopaminu, proč je tak těžké se pořádně soustředit a jak rozbít okovy algoritmů, které se snaží ovládat naši pozornost."
+    text_en: "How addictions to so-called cheap dopamine work, why it is so hard to focus properly and how to break the chains of algorithms that try to control our attention."
   - kind: podcast
     outlet: "Makej vole!"
     title: "Jak oblbnout mozek a natrénovat na ultra"
+    title_en: "How to trick your brain and train for ultras"
     url: "https://www.trailrun.cz/cs/m-396-makej-vole-podcast-56-lukas-havranek-nahoru-tv-jak-oblbnout-mozek-a-natrenovat-na-ultra"
     youtube_id: "daWt9jEZQFs"
     year: 2023
     duration_min: 41
     text: "O tréninku na ultra, specializaci na seběhy a využití glukoměru v přípravě."
+    text_en: "About training for ultras, specialising in downhill running and using a glucose meter in preparation."
   - kind: podcast
     outlet: "Deep Talks"
     title: "Jak se naučit téměř libovolný návyk?"
+    title_en: "How to learn almost any habit?"
     url: "https://www.youtube.com/watch?v=wgNeAv1a53A"
     youtube_id: "wgNeAv1a53A"
     year: 2022
     duration_min: 56
     text: "Jak dlouhodobě posilovat vůli a sebedisciplínu, jak si vybudovat pozitivní vztah k libovolné aktivitě, třeba k běhání, a jak pokračovat po tom, co selžeme."
+    text_en: "How to strengthen willpower and self-discipline in the long term, how to build a positive relationship with any activity, such as running, and how to keep going after we fail."
   - kind: rozhovor
     outlet: "Víkend MF Dnes"
     url: "https://drive.google.com/file/d/1wOpC7Sy3ss02x-jnUNq3U4BZtYsezbG5/view"
   - kind: rozhovor
     outlet: "Talent Kompas"
     title: "„Na výkonnosti je postavené celé mé fungování“"
+    title_en: "“My whole way of functioning is built on performance”"
     url: "https://talentkompas.cz/talenty/lukas-havranek-na-vykonnosti-je-postavene-cele-me-fungovani/"

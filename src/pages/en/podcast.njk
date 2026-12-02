@@ -1,0 +1,72 @@
+---
+permalink: "/en/podcast/"
+nav: "podcast"
+title: "Rezonance podcast — Lukáš Havránek"
+description: "Rezonance — Lukáš Havránek’s podcast about attention, self-discipline, habits and sustainable work in the digital age. In Czech, with auto-translated subtitles on YouTube."
+theme_color: "#FF5D01"
+og_type: "website"
+---
+{% extends "base.njk" %}
+
+{# Obrázek pro sdílení = obrázek nejnovější epizody #}
+{% block social_image %}{% set latest = collections.episodes[0] %}{% if latest and latest.data.og_image %}
+<meta property="og:image" content="{{ latest.data.og_image }}">
+<meta name="twitter:card" content="summary_large_image">
+{%- endif %}{% endblock %}
+
+{% block main %}
+  <section class="pod-hero">
+    <div class="wrap">
+      <span class="eyebrow">Podcast</span>
+      <h1><img class="pod-logo" src="{{ root }}assets/img/rezonance-pale.png" alt="Rezonance" width="989" height="120"></h1>
+      <p class="sub" style="font-size:1.08rem;margin-top:14px;max-width:52ch">{{ podcast.intro_en or podcast.intro }}</p>
+      <div class="pod-sub">
+        {%- if podcast.youtube_url %}
+        <a href="{{ podcast.youtube_url }}" target="_blank" rel="noopener" aria-label="Watch on YouTube">YouTube ↗</a>
+        {%- endif %}
+        {%- if podcast.spotify_url %}
+        <a href="{{ podcast.spotify_url }}" target="_blank" rel="noopener" aria-label="Listen on Spotify">Spotify ↗</a>
+        {%- endif %}
+        {%- if podcast.apple_url %}
+        <a href="{{ podcast.apple_url }}" target="_blank" rel="noopener" aria-label="Listen on Apple Podcasts">Apple Podcasts ↗</a>
+        {%- endif %}
+      </div>
+      <p class="pod-lang-note"><strong>The podcast is currently available in Czech only.</strong> On YouTube, you can turn on subtitles and have them translated automatically: click the gear icon in the player, choose Subtitles/CC, then Auto-translate and your language.</p>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <h2>Episodes</h2>
+      <div class="ep-list">
+{% for ep in collections.episodes %}{% set e = ep.data %}
+        <article class="ep-card">
+          {%- if (e.platform or 'youtube') == 'youtube' and e.media_id %}
+          <a href="https://www.youtube.com/watch?v={{ e.media_id }}" target="_blank" rel="noopener">
+          {%- else %}
+          <a href="{{ root }}podcast/{{ ep.fileSlug }}/">
+          {%- endif %}
+            <span class="ep-thumb"{% if not e.thumb %} style="aspect-ratio:16/9"{% endif %}>
+              {%- if e.thumb %}
+              <picture>
+                {%- if e.image and (e.image | webpSibling) %}
+                <source srcset="{{ e.image | webpSibling | assetUrl(root) }}" type="image/webp">
+                {%- endif %}
+                <img src="{{ e.thumb | assetUrl(root) }}" alt="Rezonance — episode {{ e.title_en or e.title }}" width="1280" height="720" loading="lazy">
+              </picture>
+              {%- endif %}
+              <span class="ep-num">{{ e.episode }}</span>
+            </span>
+            <div class="ep-body">
+              <h2>{{ e.title_en or e.title }}</h2>
+              <p>{{ e.card_text_en or e.card_text or e.description }}</p>
+              <div class="ep-meta">{% if e.duration_min %}<span>approx. {{ e.duration_min }} min</span><span>·</span>{% endif %}<span>{{ e.platform_label }}</span><span>·</span><span>in Czech</span></div>
+            </div>
+          </a>
+        </article>
+{% endfor %}
+      </div>
+    </div>
+  </section>
+
+{% endblock %}
