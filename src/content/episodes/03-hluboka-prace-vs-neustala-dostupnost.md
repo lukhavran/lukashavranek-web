@@ -9,6 +9,8 @@ media_id: jqAybr0gV9E
 description: "Proč nejde zároveň dělat hlubokou práci a být neustále k zastižení. Třetí epizoda podcastu Rezonance o vyrušování, přepínání úkolů a pocitu bezpečí."
 social_description: "Firmy chtějí hlubokou práci bez chyb a zároveň neustálou dostupnost. Proč to nejde a proč základem soustředění není vypnutí notifikací, ale pocit bezpečí."
 card_text: "Firmy chtějí hlubokou práci a zároveň neustálou dostupnost. O tom, proč to nejde a co soustředěný čas skutečně chrání."
+title_en: "Deep work vs. constant availability"
+card_text_en: "Companies want deep work and constant availability at the same time. Why that doesn't work and what really protects focused time."
 lead: "Chodíte do práce dřív nebo si náročné úkoly necháváte na home office, protože v kanceláři se nedá soustředit? Nejste v tom sami. Firmy chtějí, abychom zvládali hlubokou práci — komplexní, kreativní úkoly bez chyb — a zároveň byli pořád k zastižení na mailu, v Teams, na Slacku i na telefonu."
 chapters:
   - time: "0:29"

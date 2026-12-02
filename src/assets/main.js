@@ -1,4 +1,6 @@
 (function(){
+  var EN = document.documentElement.lang === 'en';
+
   // mobile menu
   var burger = document.getElementById('burger');
   var links = document.getElementById('navLinks');
@@ -49,8 +51,11 @@
       if(count){
         if(active.size === 0){ count.textContent = ''; }
         else {
-          var word = visible === 1 ? 'téma' : (visible >= 2 && visible <= 4 ? 'témata' : 'témat');
-          count.textContent = 'Zobrazeno ' + visible + ' ' + word + ' z ' + topics.length + '.';
+          if(EN){ count.textContent = 'Showing ' + visible + ' of ' + topics.length + ' topics.'; }
+          else {
+            var word = visible === 1 ? 'téma' : (visible >= 2 && visible <= 4 ? 'témata' : 'témat');
+            count.textContent = 'Zobrazeno ' + visible + ' ' + word + ' z ' + topics.length + '.';
+          }
         }
       }
       filterBtns.forEach(function(b){
@@ -83,6 +88,7 @@
   function validEmail(v){ return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()); }
   document.querySelectorAll('form[data-contact-form]').forEach(function(form){
     var btn = form.querySelector('button[type="submit"]');
+    var btnLabel = btn ? btn.textContent : '';
     var success = form.querySelector('.form-success');
     var error = form.querySelector('.form-error');
     form.addEventListener('submit', function(e){
@@ -104,7 +110,7 @@
       }
       if(success) success.style.display = 'none';
       if(error) error.style.display = 'none';
-      if(btn){ btn.disabled = true; btn.textContent = 'Odesílám…'; }
+      if(btn){ btn.disabled = true; btn.textContent = EN ? 'Sending…' : 'Odesílám…'; }
       fetch('/', {
         method: 'POST',
         headers: {'Content-Type': 'application/x-www-form-urlencoded'},
@@ -116,7 +122,7 @@
       }).catch(function(){
         if(error){ error.style.display = 'block'; error.scrollIntoView({block:'center'}); }
       }).then(function(){
-        if(btn){ btn.disabled = false; btn.textContent = 'Odeslat'; }
+        if(btn){ btn.disabled = false; btn.textContent = btnLabel; }
       });
     });
     form.querySelectorAll('input[required], textarea[required]').forEach(function(input){

@@ -1,0 +1,84 @@
+---
+permalink: "/en/about/"
+nav: "o-mne"
+title: "About — Lukáš Havránek, personal development trainer"
+description: "Since 2010, hundreds of workshops and talks on attention, self-discipline and mindfulness. A long-standing collaboration with the GrowJOB institute. Training in English and Czech."
+og_title: "About — Lukáš Havránek, personal development trainer"
+og_description: "Since 2010, hundreds of workshops and talks on attention, self-discipline and mindfulness. A long-standing collaboration with the GrowJOB institute. Training in English and Czech."
+og_type: "website"
+theme_color: "#0E1E38"
+---
+{% extends "base.njk" %}
+{% block main %}
+
+  <section class="block">
+    <div class="wrap about-hero">
+      <picture class="portrait"><source srcset="{{ root }}assets/img/portret.webp" type="image/webp"><img src="{{ root }}assets/img/portret.jpg" alt="Ing. Lukáš Havránek, personal development trainer" width="1000" height="1150" loading="lazy"></picture>
+      <div class="txt">
+        <span class="eyebrow">About me</span>
+        <h1 style="font-size:clamp(1.9rem,4vw,2.8rem)">Lukáš Havránek</h1>
+        <p class="sub" style="margin-bottom:20px">Trainer</p>
+        <p class="lead">I am a personal development trainer focusing on topics such as attention, self-discipline and mindfulness.</p>
+        <p>Since 2010, I have led hundreds of workshops and talks and spent thousands of hours working directly with training participants from a wide range of companies, professions, industries and countries. I have a long-standing collaboration with the GrowJOB educational institute. I speak and lecture fluently in English.</p>
+        <p>My work helps people regain a calm mind, create an environment in which they can truly concentrate, and build habits that support deep work.</p>
+        <p>As part of the <a href="https://www.nahoru.tv/" target="_blank" rel="noopener">naHoru.tv</a> project, which I co-founded, I host the <a href="https://www.youtube.com/c/nahorutv" target="_blank" rel="noopener">podcast</a> of the same name, in which I have interviewed more than 70 personalities from the Czech outdoor scene. I also work there as a producer of <a href="https://www.nahoru.tv/dokumenty" target="_blank" rel="noopener">mountain-themed documentary films</a>. On naHoru.tv, we have also written openly about our own failure: an attempt to climb Piz Bernina that ended in a helicopter rescue (<a href="https://www.nahoru.tv/post/1-3-zkusenost-k-ne-zaplaceni-fiasko" target="_blank" rel="noopener">article in Czech</a>).</p>
+        <p style="font-style:italic;font-size:.92rem;opacity:.8;margin-top:22px">I studied Economics and Management at Brno University of Technology (Bc.) and Strategic Management at SVŠES in Prague (Ing.). I spent a year studying in South Carolina, USA. I live in Olomouc with my wife and daughter. I love running and climbing in the mountains, reading and playing the guitar.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block bg-mint">
+    <div class="wrap">
+      <div class="center"><h2>Why work with me?</h2></div>
+      <div class="why-grid">
+        <div class="why-card"><h3>Practical and sustainable</h3><p>Although I love theory and short, punchy talks, what I truly enjoy is long-term, systematic work with a small group. I care about real change, not short-lived bursts of motivation.</p></div>
+        <div class="why-card"><h3>Experience beyond the training room</h3><p>Six weeks spent on a meditation retreat, 500 hours of personal psychoanalysis, 25 ultramarathons of 100 kilometres: these are experiences that training participants find inspiring.</p></div>
+        <div class="why-card"><h3>In touch for the long term</h3><p>I run a WhatsApp group for participants of my training sessions, where I regularly, but not too often, remind them of what we covered. I am a trainer who wants to stay available for the long term.</p></div>
+        <div class="why-card"><h3>Tailored together</h3><p>Once you give me the context of your company, I can prepare the content and its format so that it fully engages the participants. With prior agreement, I can adapt the topics substantially to what you need.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block tight">
+    <div class="wrap center">
+      <h2>References and partner projects</h2>
+      <div class="logo-strip">
+        <img src="{{ root }}assets/img/ibm.png" width="275" height="120" alt="IBM" loading="lazy"><img src="{{ root }}assets/img/avast.png" width="347" height="120" alt="Avast" loading="lazy"><img src="{{ root }}assets/img/cnb.png" width="192" height="120" alt="Czech National Bank" loading="lazy"><img src="{{ root }}assets/img/sap.png" width="227" height="120" alt="SAP" loading="lazy"><img src="{{ root }}assets/img/leo-express.png" width="264" height="120" alt="Leo Express" loading="lazy"><img src="{{ root }}assets/img/toyota.png" width="164" height="120" alt="Toyota" loading="lazy"><img src="{{ root }}assets/img/hp.png" width="119" height="120" alt="HP" loading="lazy"><img src="{{ root }}assets/img/prague-airport.png" width="401" height="120" alt="Prague Airport" loading="lazy">
+      </div>
+      <div class="logo-strip projects">
+        <img src="{{ root }}assets/img/nahoru-tv-bw.png" width="486" height="120" alt="naHoru.tv" loading="lazy"><img src="{{ root }}assets/img/lysa-bw.png" width="170" height="120" alt="LYSA — documentary film" loading="lazy"><img src="{{ root }}assets/img/1000-miles-bw.png" width="381" height="120" alt="1000 MILES adventure" loading="lazy"><img src="{{ root }}assets/img/b7-bw.png" width="249" height="120" alt="B7 documentary" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="block tight" id="media">
+    <div class="wrap">
+      <span class="eyebrow">In the media and interviews</span>
+      <h2>Conversations about habits, dopamine and running</h2>
+      <ul class="media-list">
+{%- for m in media.appearances %}
+        <li class="media-item">
+          <a href="{{ m.url }}" target="_blank" rel="noopener">
+            <span class="media-kind {{ m.kind }}">{{ 'Podcast' if m.kind == 'podcast' else 'Interview' }}</span>
+            <span class="media-name">{{ m.outlet }}{% if m.title_en or m.title %} — {{ m.title_en or m.title }}{% endif %}</span>
+            <span class="media-arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+{%- endfor %}
+      </ul>
+      <p style="font-size:.82rem;opacity:.6;margin-top:16px">All interviews are in Czech. Links open in a new window. More about each interview on the <a href="{{ root }}en/media/">Media</a> page.</p>
+    </div>
+  </section>
+
+  <section class="block tight" style="padding-bottom:90px">
+    <div class="wrap">
+      <div class="why-card" style="display:flex;gap:30px;align-items:center;flex-wrap:wrap">
+        <p style="flex:1;min-width:260px;font-size:1.02rem"><strong style="font-style:italic">For fifteen years, I have been working with GrowJOB s.r.o., and I deliver most of my topics in collaboration with them.</strong></p>
+        <div style="display:flex;gap:22px;align-items:center;flex-wrap:wrap">
+          <img src="{{ root }}assets/img/growjob-white.png" width="145" height="54" alt="GrowJOB" loading="lazy">
+          <img src="{{ root }}assets/img/konec-prokrastinace-white.png" width="69" height="70" alt="Konec prokrastinace (End of Procrastination)" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+{% endblock %}

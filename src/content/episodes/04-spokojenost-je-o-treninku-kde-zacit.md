@@ -9,6 +9,8 @@ media_id: 2FoBGhjw8bI
 description: "Spokojenost není toxická pozitivita. Čtvrtá epizoda podcastu Rezonance o pozornosti, vhledu, propojení s ostatními a smyslu jako oblastech k tréninku."
 social_description: "Jaký je rozdíl mezi spokojeností a toxickou pozitivitou a se kterými čtyřmi oblastmi můžeme pracovat: pozornost, vhled, propojení s ostatními a smysl."
 card_text: "Musíme být pořád šťastní? Naštěstí ne. O rozdílu mezi spokojeností a toxickou pozitivitou a o čtyřech oblastech, se kterými můžeme pracovat."
+title_en: "Contentment takes training. Where to start?"
+card_text_en: "Do we have to be happy all the time? Fortunately not. About the difference between contentment and toxic positivity, and four areas we can work with."
 lead: "Musíme být pořád šťastní, ignorovat všechno negativní a udržovat úsměv od rána do večera? Naštěstí ne. Spokojenost a toxická pozitivita jsou dvě různé věci — a se spokojeností se dá pracovat."
 chapters:
   - time: "0:00"

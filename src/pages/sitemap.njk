@@ -12,6 +12,14 @@ eleventyExcludeFromCollections: true
   <url><loc>{{ site.url }}/blog/</loc><priority>0.6</priority></url>
   <url><loc>{{ site.url }}/podcast/</loc><priority>0.7</priority></url>
   <url><loc>{{ site.url }}/v-mediich/</loc><priority>0.6</priority></url>
+  <url><loc>{{ site.url }}/en/</loc><priority>0.8</priority></url>
+  <url><loc>{{ site.url }}/en/training/</loc><priority>0.7</priority></url>
+  <url><loc>{{ site.url }}/en/hosting/</loc><priority>0.6</priority></url>
+  <url><loc>{{ site.url }}/en/about/</loc><priority>0.6</priority></url>
+  <url><loc>{{ site.url }}/en/contact/</loc><priority>0.6</priority></url>
+  <url><loc>{{ site.url }}/en/blog/</loc><priority>0.4</priority></url>
+  <url><loc>{{ site.url }}/en/podcast/</loc><priority>0.5</priority></url>
+  <url><loc>{{ site.url }}/en/media/</loc><priority>0.4</priority></url>
 {%- for ep in collections.episodes %}
   <url><loc>{{ site.url }}/podcast/{{ ep.fileSlug }}/</loc><priority>0.6</priority></url>
 {%- endfor %}

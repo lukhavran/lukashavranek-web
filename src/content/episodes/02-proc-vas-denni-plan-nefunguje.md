@@ -9,6 +9,8 @@ media_id: V_PcPf4pQuE
 description: "Nacpete si den úkoly a stejně nestíháte? Druhá epizoda podcastu Rezonance o tom, jak si postavit denní plán, který vás zklidní, ne rozhodí."
 social_description: "Proč snaha stihnout víc zvyšuje jen stres, ne výkon, a jaké zásady dělají z denního plánu oporu místo dalšího zdroje zahlcení."
 card_text: "Nacpete si den úkoly a stejně nestíháte? O tom, proč snaha stihnout víc zvyšuje stres, ne výkon, a jak plánovat s klidnou hlavou."
+title_en: "Why your daily plan doesn't work"
+card_text_en: "You pack your day with tasks and still can't keep up? Why trying to get more done increases stress rather than performance, and how to plan with a calm mind."
 image: /assets/img/ep-02.jpg
 lead: "Máte den nacpaný úkoly, a přesto pořád nestíháte? Problém možná není v tom, že děláte málo, ale v tom, jak plánujete. Snaha „stihnout víc“ totiž zvyšuje hlavně stres — výkon ne."
 chapters:

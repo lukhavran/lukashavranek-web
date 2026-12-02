@@ -10,6 +10,8 @@ media_id: p1sZNBIoM60
 description: "Proč vám návyky nevydrží? Děláte si je zbytečně těžké. První epizoda podcastu Rezonance o třech přesvědčeních, která sabotují snahu o změnu."
 social_description: "Proč návyky nestojí na přemáhání se a jaká tři přesvědčení nám nejčastěji sabotují snahu o změnu."
 card_text: "Proč vám návyky nevydrží? Děláte si je zbytečně těžké. O třech přesvědčeních, která nám sabotují snahu o změnu."
+title_en: "You are not lazy!"
+card_text_en: "Why don't your habits last? You make them unnecessarily hard. About three beliefs that sabotage our efforts to change."
 image: /assets/img/ep-01.jpg
 lead: "Máte pocit, že jste líní a chybí vám silná vůle? Že jste zkazili už desáté předsevzetí a zbývají jen výčitky? Problém obvykle není ve slabé vůli — selhává spíš systém a tři přesvědčení, která jsme si se sebedisciplínou spojili."
 chapters:

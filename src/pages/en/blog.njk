@@ -1,0 +1,46 @@
+---
+permalink: "/en/blog/"
+nav: "blog"
+title: "Blog on attention, habits and energy | Lukáš Havránek"
+description: "Articles by Lukáš Havránek on focus, building habits, planning and working with energy. Practical, clear and backed by research. In Czech."
+og_type: "website"
+---
+{% extends "base.njk" %}
+{%- set cat_en = { navyky: "Habits", pozornost: "Attention", planovani: "Planning", energie: "Energy", beh: "Running" } -%}
+
+{% block main %}
+
+  <section class="block">
+    <div class="wrap">
+      <span class="eyebrow">Blog</span>
+      <h1 style="font-size:clamp(1.9rem,4vw,2.6rem)">Articles on attention, habits and energy</h1>
+      <p class="sub" style="margin-top:8px">Short, practical and clear.</p>
+
+      <div class="blog-note" style="margin-top:22px">
+        <strong>Note:</strong> the articles are in Czech. I wrote them for the <a href="https://www.growjob.com/blog/" target="_blank" rel="noopener">GrowJOB</a> educational institute, with which I have a long-standing collaboration, and they open on its website. The titles and summaries below are translated.
+      </div>
+
+      <div class="blog-grid">
+{%- for a in collections.articles %}{% set d = a.data %}
+        <article class="blog-card">
+          {%- if d.external_url %}
+          <a href="{{ d.external_url }}" class="card-link" target="_blank" rel="noopener">
+          {%- else %}
+          <a href="{{ root }}blog/{{ a.fileSlug }}/" class="card-link">
+          {%- endif %}
+            <span class="cat cat-{{ d.category }}">{{ cat_en[d.category] or categories[d.category] }}</span>
+            <h2>{{ d.title_en or d.title }}</h2>
+            <p>{{ d.summary_en or d.summary }}</p>
+            {%- if d.external_url %}
+            <span class="meta">Read on the {{ d.source or 'GrowJOB' }} blog (in Czech) <span class="arrow" aria-hidden="true">↗</span></span>
+            {%- else %}
+            <span class="meta">Read the article (in Czech) <span class="arrow" aria-hidden="true">→</span></span>
+            {%- endif %}
+          </a>
+        </article>
+{%- endfor %}
+      </div>
+    </div>
+  </section>
+
+{% endblock %}
