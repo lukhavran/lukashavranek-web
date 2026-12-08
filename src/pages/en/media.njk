@@ -15,7 +15,7 @@ og_type: "website"
       <span class="eyebrow">In the Media</span>
       <h1 style="font-size:clamp(1.9rem,4vw,2.6rem)">Conversations about Habits, Dopamine and Running</h1>
       <p class="sub" style="margin-top:8px">{{ media.intro_en or media.intro }}</p>
-      <p style="font-size:.88rem;opacity:.75;margin-top:10px">All interviews are in Czech; the titles and descriptions are translated. On YouTube, you can turn on auto-translated subtitles.</p>
+      <p class="lang-note"><strong>All interviews are in Czech.</strong> The titles and descriptions are translated. On YouTube, you can turn on subtitles and have them translated automatically: click the gear icon in the player, choose Subtitles/CC, then Auto-translate and your language.</p>
 
       <div class="ep-list">
 {%- for m in media.appearances %}{% if m.youtube_id %}
@@ -25,12 +25,12 @@ og_type: "website"
               <img src="https://i.ytimg.com/vi/{{ m.youtube_id }}/maxresdefault.jpg" alt="{{ m.outlet }} — {{ m.title_en or m.title }}" width="1280" height="720" loading="lazy">
             </span>
             <div class="ep-body">
-              <span class="eyebrow" style="margin-bottom:6px">{{ m.outlet }}</span>
+              <span class="eyebrow" style="margin-bottom:6px">{{ m.outlet }}</span><span class="lang-pill">In Czech</span>
               <h2>{{ m.title_en or m.title }}</h2>
               {%- if m.text_en or m.text %}
               <p>{{ m.text_en or m.text }}</p>
               {%- endif %}
-              <div class="ep-meta"><span class="media-lang-meta">In Czech</span><span>·</span>{% if m.year %}<span>{{ m.year }}</span><span>·</span>{% endif %}{% if m.duration_min %}<span>approx. {{ m.duration_min }} min</span><span>·</span>{% endif %}<span>Play ↗</span></div>
+              <div class="ep-meta">{% if m.year %}<span>{{ m.year }}</span><span>·</span>{% endif %}{% if m.duration_min %}<span>approx. {{ m.duration_min }} min</span><span>·</span>{% endif %}<span>Play ↗</span></div>
             </div>
           </a>
         </article>
