@@ -58,7 +58,7 @@ module.exports = {
     growjob_line: "Patnáct let ve spolupráci s GrowJOB s.r.o.",
   },
   en: {
-    locale: "en_GB",
+    locale: "en_US",
     skip: "Skip to content",
     to_top: "Back to top",
     nav_label: "Main navigation",
@@ -73,7 +73,7 @@ module.exports = {
       { key: "home", href: "en/", label: "Home" },
       { key: "o-mne", href: "en/about/", label: "About" },
       { key: "nabidka", href: "en/training/", label: "Training" },
-      { key: "moderovani", href: "en/hosting/", label: "Event hosting" },
+      { key: "moderovani", href: "en/hosting/", label: "Event Hosting" },
       { key: "media", href: "en/media/", label: "Media" },
       { key: "blog", href: "en/blog/", label: "Blog" },
       { key: "podcast", href: "en/podcast/", label: "Podcast" },
