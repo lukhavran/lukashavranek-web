@@ -281,6 +281,8 @@ form .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .field.error input,.field.error textarea{border-color:#C23A00}
 .field .err-msg{display:none;font-size:.8rem;color:#C23A00;margin-top:5px;font-weight:600}
 .field.error .err-msg{display:block}
+.form-note{font-size:.8rem;margin-top:12px;opacity:.75}
+.form-note a{color:inherit;text-decoration:underline}
 .form-success{display:none;background:var(--mint);border-radius:14px;padding:18px 20px;margin-top:18px;font-weight:500;color:var(--forest)}
 .form-error{display:none;background:#FBE9E2;border-radius:14px;padding:18px 20px;margin-top:18px;font-weight:500;color:#C23A00}
 

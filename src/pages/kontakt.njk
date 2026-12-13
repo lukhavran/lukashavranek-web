@@ -44,7 +44,8 @@ theme_color: "#0E1E38"
         <div style="background:var(--mint-light);border-radius:16px;padding:24px 26px;margin-top:30px;font-size:.85rem;line-height:1.8">
           <strong style="font-style:italic;color:var(--forest)">Fakturační údaje</strong><br>
           Ing. Lukáš Havránek · IČO: 74769286 · DIČ: CZ8709206000<br>
-          Erenburgova 204/3, 779 00 Olomouc · plátce DPH<br><br>
+          Erenburgova 204/3, 779 00 Olomouc · plátce DPH<br>
+          Zapsán v živnostenském rejstříku<br><br>
           GrowJOB s.r.o. · IČ: 28310888 · DIČ: CZ28310888<br>
           Šumavská 416/15, 602 00 Brno<br>
           <span style="opacity:.7">Zapsaná v obchodním rejstříku vedeném Krajským soudem v Brně, oddíl C, vložka 60453</span>
@@ -63,6 +64,7 @@ theme_color: "#0E1E38"
           <div class="field"><label for="k-predmet">Předmět *</label><input type="text" id="k-predmet" name="predmet" required><span class="err-msg">Vyplňte prosím předmět zprávy.</span></div>
           <div class="field"><label for="k-zprava">Zpráva *</label><textarea id="k-zprava" name="zprava" rows="6" required></textarea><span class="err-msg">Napište prosím zprávu.</span></div>
           <button type="submit" class="btn btn-primary">Odeslat</button>
+          <p class="form-note">Údaje použiju jen k odpovědi na vaši zprávu. <a href="{{ root }}ochrana-osobnich-udaju/">Jak nakládám s osobními údaji</a></p>
           <div class="form-success" role="status">Děkuji za zprávu! Ozvu se vám co nejdříve.</div>
           <div class="form-error" role="alert">Zprávu se nepodařilo odeslat. Zkuste to prosím znovu, nebo napište přímo na <a href="mailto:lukas@lukashavranek.cz">lukas@lukashavranek.cz</a>.</div>
         </form>

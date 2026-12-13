@@ -13,6 +13,7 @@ const pairs = {
   "/blog/": "/en/blog/",
   "/podcast/": "/en/podcast/",
   "/kontakt/": "/en/contact/",
+  "/ochrana-osobnich-udaju/": "/en/privacy/",
 };
 
 const alt = {};
@@ -53,8 +54,9 @@ module.exports = {
     wa_aria: "WhatsApp skupina",
     billing: "Fakturační údaje",
     billing_html:
-      "Ing. Lukáš Havránek · IČO: 74769286 · DIČ: CZ8709206000<br>\n          Erenburgova 204/3, 779 00 Olomouc · plátce DPH<br><br>\n          GrowJOB s.r.o. · IČ: 28310888 · DIČ: CZ28310888<br>\n          Šumavská 416/15, 602 00 Brno<br>\n          Zapsaná v obchodním rejstříku vedeném Krajským soudem v Brně, oddíl C, vložka 60453",
+      "Ing. Lukáš Havránek · IČO: 74769286 · DIČ: CZ8709206000<br>\n          Erenburgova 204/3, 779 00 Olomouc · plátce DPH<br>\n          Zapsán v živnostenském rejstříku<br><br>\n          GrowJOB s.r.o. · IČ: 28310888 · DIČ: CZ28310888<br>\n          Šumavská 416/15, 602 00 Brno<br>\n          Zapsaná v obchodním rejstříku vedeném Krajským soudem v Brně, oddíl C, vložka 60453",
     copyright: "© 2026 Lukáš Havránek. Všechna práva vyhrazena.",
+    privacy: { href: "ochrana-osobnich-udaju/", label: "Ochrana osobních údajů" },
     growjob_line: "Patnáct let ve spolupráci s GrowJOB s.r.o.",
   },
   en: {
@@ -86,8 +88,9 @@ module.exports = {
     wa_aria: "",
     billing: "Billing details",
     billing_html:
-      "Ing. Lukáš Havránek · Company ID (IČO): 74769286 · VAT ID: CZ8709206000<br>\n          Erenburgova 204/3, 779 00 Olomouc, Czech Republic · VAT payer<br><br>\n          GrowJOB s.r.o. · Company ID (IČ): 28310888 · VAT ID: CZ28310888<br>\n          Šumavská 416/15, 602 00 Brno, Czech Republic<br>\n          Registered in the Commercial Register kept by the Regional Court in Brno, Section C, File 60453",
+      "Ing. Lukáš Havránek · Company ID (IČO): 74769286 · VAT ID: CZ8709206000<br>\n          Erenburgova 204/3, 779 00 Olomouc, Czech Republic · VAT payer<br>\n          Registered in the Czech Trade Licensing Register<br><br>\n          GrowJOB s.r.o. · Company ID (IČ): 28310888 · VAT ID: CZ28310888<br>\n          Šumavská 416/15, 602 00 Brno, Czech Republic<br>\n          Registered in the Commercial Register kept by the Regional Court in Brno, Section C, File 60453",
     copyright: "© 2026 Lukáš Havránek. All rights reserved.",
+    privacy: { href: "en/privacy/", label: "Privacy policy" },
     growjob_line: "Fifteen years of collaboration with GrowJOB s.r.o.",
   },
 };
