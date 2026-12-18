@@ -2,6 +2,15 @@ intro: "Výběr podcastů a rozhovorů, ve kterých jsem byl hostem: od sebedisc
 intro_en: "A selection of podcasts and interviews in which I was a guest: from self-discipline and attention to the Beskydy Seven mountain race."
 appearances:
   - kind: podcast
+    outlet: "naHoru.tv"
+    title: "Ultraběžec a moderátor naHoru.tv Lukáš Havránek"
+    title_en: "Ultrarunner and naHoru.tv host Lukáš Havránek"
+    url: "https://www.youtube.com/watch?v=EflMKK_TAM0"
+    youtube_id: "EflMKK_TAM0"
+    year: 2026
+    text: "Po 70 rozhovorech, které jsem sám moderoval, tentokrát na druhé straně stolu. O první stomílovce v Nice, krizi během závodu, halucinacích a práci s vlastní hlavou."
+    text_en: "After hosting 70 interviews myself, this time on the other side of the table. About my first 100-miler in Nice, the crisis during the race, hallucinations and working with my own head."
+  - kind: podcast
     outlet: "BrainCast"
     title: "B7 nedokončí každý třetí. Co s tím?"
     title_en: "One in three doesn't finish B7. What can be done about it?"
